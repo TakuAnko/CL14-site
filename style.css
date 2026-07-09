@@ -1,0 +1,70 @@
+body{
+    position: relative;
+    
+}
+
+.bg{
+    position:absolute;
+    left:0;
+    top:0;
+}
+#front{
+pointer-events: none;
+}
+
+.butterfly{
+    position:absolute;
+    width:80px;
+    transition:all 2s;
+    height:70px;
+}
+
+.foo{
+    position:absolute;
+    width:60px;
+     transition: all 2s;
+    height:45px;
+}
+
+#butterfly0{
+    left:200px;
+    top:410px;
+}
+
+#butterfly1{
+    left:420px;
+    top:380px;
+}
+
+#butterfly2{
+    left:700px;
+    top:430px;
+}
+
+#f0{
+    left:400px;
+    top:220px;
+}
+
+#f1{
+    left:440px;
+    top:240px;
+}
+
+#f2{
+    left:480px;
+    top:260px;
+}
+
+#f3{
+    left:520px;
+    top:300px;
+}
+
+#f4{
+    left:560px;
+    top:200px;
+}
+.message{
+color: #C2255C;font-weight: bold;background-color: rgba(255,255,255,0.4);font-size: 26px;position: absolute; left: 20px; top: 20px;pointer-events: none;
+}
